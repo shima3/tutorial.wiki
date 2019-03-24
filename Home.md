@@ -2,7 +2,7 @@
 
 継続渡しスタイルのラムダ計算とSchemeに基づく関数型スクリプト言語
 
-[index.html](index.html)
+[https://github.com/shima3/tutorial/blob/master/index.html](index.html)
 
 ## Description
 
